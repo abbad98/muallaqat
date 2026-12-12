@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شرح أبيات المعلقات</title>
+<meta name="claude:search" content="صفحة شرح لستة أبيات من المعلقات محفورة على مسكات تسلق خشبية، بالعربية والإنجليزية. فيها مقدمة عن العصر الجاهلي والمعلقات، ولكل بيت معناه ومفرداته وبلاغته ونبذة عن شاعره، وتفتح على البيت المطلوب من ملصق NFC.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6efe4,#1b120b);--card:light-dark(#fffaf2,#261a10);--ink:light-dark(#2b1a0d,#f3e6d3);--soft:light-dark(#6b5440,#c9b294);--wood:light-dark(#7a4e2a,#3a2615);--gold:light-dark(#9a7417,#d9b25a);--line:light-dark(#e3d4bd,#3d2b1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.8 'Amiri',serif;overflow-x:clip}
+h1,h2,h3{font-family:'Reem Kufi','Amiri',serif;font-weight:700;margin:0}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] h3{font-family:'Amiri',serif}
+a{color:var(--gold)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--wood);color:#f6e7cf;padding:20px 18px 26px}
+.top .in{max-width:760px;margin:0 auto}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.bar a{color:#e6c77a;text-decoration:none;font-size:15px;min-height:44px;display:flex;align-items:center}
+#lang{font:700 15px 'Amiri',serif;background:transparent;color:#f6e7cf;border:1px solid #e6c77a;border-radius:999px;padding:6px 16px;min-height:44px;cursor:pointer}
+#lang:focus-visible,.list a:focus-visible{outline:3px solid #e6c77a;outline-offset:2px}
+.top .n{font-size:15px;color:#e6c77a;margin:0 0 6px}
+.top h1{font-size:40px;line-height:1.2}
+.top .m{font-size:16px;color:#e9d6b8;margin:8px 0 0}
+.verse{max-width:760px;margin:0 auto;padding:30px 18px 6px;text-align:center}
+.verse p{margin:0;font-size:27px;line-height:1.9;font-weight:700;direction:rtl}
+.verse .sep{display:block;color:var(--gold);font-size:18px;line-height:1}
+.verse .tr{direction:ltr;font-size:19px;font-weight:400;font-style:italic;color:var(--soft);margin-top:14px;line-height:1.6}
+main{max-width:760px;margin:0 auto;padding:6px 18px 24px}
+section{border-top:1px solid var(--line);padding:18px 0}
+section h3{font-size:19px;color:var(--gold);margin-bottom:6px}
+section p{margin:0 0 10px}section p:last-child{margin:0}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px}
+dt{font-weight:700}dd{margin:0;color:var(--soft)}
+nav{max-width:760px;margin:0 auto;padding:8px 18px 40px}
+nav h3{font-size:17px;color:var(--soft);margin:0 0 10px}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.list a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:44px}
+.list a b{display:block;font-size:17px}
+.list a span{font-size:14px;color:var(--soft)}
+.list a[aria-current]{border-color:var(--gold)}
+@media(max-width:420px){.top h1{font-size:32px}.verse p{font-size:23px}.list{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="top"><div class="in">
+<div class="bar"><a id="home" href="#"></a><button id="lang" type="button"></button></div>
+<p class="n" id="num"></p><h1 id="title"></h1><p class="m" id="meta"></p>
+</div></header>
+<div class="verse" id="verse"></div>
+<main id="body"></main>
+<nav><h3 id="navh"></h3><div class="list" id="list"></div></nav>
+<script>
+{
+const UI={
+ar:{home:'الرئيسية',lang:'English',title:'المعلّقات على الجدار',meta:'ستة أبيات من أشهر قصائد العرب قبل الإسلام، محفورة على مسكات الجدار. اختر بيتًا لقراءة شرحه.',all:'الأبيات الستة',others:'الأبيات الأخرى',
+ sec:{m:'المعنى',w:'المفردات',b:'سرّ البلاغة',p:'عن الشاعر'},
+ intro:[['العصر الجاهلي','هو الزمن الذي سبق ظهور الإسلام في جزيرة العرب، ووصلنا من شعره ما قيل في نحو قرن ونصف قبل البعثة. عاش العرب قبائل في البادية والواحات، يتنقلون وراء الماء والمرعى، وتقوم حياتهم على الكرم والشجاعة والوفاء للقبيلة.'],
+ ['الشعر ديوان العرب','لم يكن الشعر عندهم ترفًا، بل كان سجلّ أيامهم وحروبهم وأنسابهم ومفاخرهم. وكانت القبيلة تحتفل إذا نبغ فيها شاعر، لأنه لسانها والمدافع عنها. وكان الشعر يُحفظ ويُروى شفاهًا جيلًا بعد جيل، ويُتناشد في الأسواق الكبرى مثل سوق عكاظ.'],
+ ['المعلّقات','هي أطول قصائد ذلك العصر وأجودها. قيل إنها سُمّيت بذلك لأنها عُلّقت على أستار الكعبة، ويشكّ كثير من الباحثين في هذه الرواية، وقيل لأنها نفيسة كالعِلق، أي الشيء الثمين. وهي سبع عند بعض الشرّاح كالزوزني، وعشر عند التبريزي. وتبدأ القصيدة عادةً بالوقوف على أطلال الديار، ثم وصف الرحلة والناقة، ثم غرضها من فخر أو مدح أو حكمة.'],
+ ['على هذا الجدار','ستة أبيات لستة شعراء من أصحاب المعلقات العشر، كل بيت على مسكة. امسح الملصق على أي مسكة لتقرأ شرح بيتها.']]},
+en:{home:'Home',lang:'العربية',title:'The Muʿallaqāt on the Wall',meta:'Six lines from the most celebrated Arabic poems before Islam, carved into the holds of this wall. Choose a line to read about it.',all:'The six lines',others:'Other lines',
+ sec:{m:'Meaning',w:'Key words',b:'Why it is admired',p:'About the poet'},
+ intro:[['The pre-Islamic era','Arabs call it al-Jāhiliyya, the age before Islam. The poetry that survives from it was composed in roughly the 150 years before the Prophet’s mission. Arabia was a land of tribes moving between wells and pastures, and their ideals were generosity, courage and loyalty to the tribe.'],
+ ['Poetry, the record of the Arabs','Poetry was not a luxury. It was the record of a tribe’s battles, lineage and glory, and a gifted poet was celebrated as his people’s voice and defender. Poems were memorised and passed on by word of mouth, and recited at great fairs such as the market of ʿUkāẓ.'],
+ ['The Muʿallaqāt','The name means “the hung poems.” Tradition says they were hung on the Kaaba, though many scholars doubt this; others say the name marks them as precious. Some classical commentators count seven, others ten. A typical poem opens at the ruins of a beloved’s abandoned camp, moves to a desert journey, and ends with its main theme: pride, praise or wisdom.'],
+ ['On this wall','Six lines by six poets of the ten Muʿallaqāt, one line on each hold. Tap the sticker on any hold to read about its line.']]}};
+const V=[
+{id:'imru',
+ ar:{n:'المسكة الأولى',poet:'امرؤ القيس',meta:'من معلقته «قفا نبكِ» · بحر الطويل',
+  w:[['سُدوله','ستوره، جمع سَدْل وهو الستر المُرخى'],['ليبتلي','ليختبر صبري']],
+  m:'ربَّ ليلٍ كأمواج البحر في ظلمته وهوله وتتابعه، أرخى عليّ ستوره ومعها كل أنواع الهموم، كأنه يريد أن يختبر صبري.',
+  b:'جعل الليل كائنًا حيًّا يرخي الستائر ويختبر الشاعر، وشبّهه بموج البحر فجمع في صورة واحدة الظلمة والاتساع والتلاحق الذي لا ينقطع. ويكمله بعده بمخاطبة الليل: «ألا أيها الليلُ الطويلُ ألا انجلي».',
+  p:'امرؤ القيس بن حُجر الكِندي، ابن ملك قبيلة كندة، ولُقّب «الملك الضليل». عاش لهوًا في شبابه، فلما قُتل أبوه قال: «اليوم خمر وغدًا أمر»، وقضى بقية حياته يطلب ثأره ومُلك أبيه، حتى مات في طريق عودته من بلاد الروم نحو سنة ٥٤٠م. يُعدّ أشهر شعراء الجاهلية، وهو أول من وقف على الأطلال وبكاها، ومعلقته أشهر المعلقات.'},
+ en:{n:'Hold 1',poet:'Imruʾ al-Qays',meta:'From his Muʿallaqa “Stop, let us weep” · ṭawīl metre',
+  tr:'Many a night, like the waves of the sea, has let its curtains fall upon me with every kind of sorrow, to put me to the test.',
+  w:[['sudūl','curtains let down'],['li-yabtalī','to test me']],
+  m:'The night falls over the poet like the sea: dark, vast and wave after wave, bringing every sorrow with it, as if it wants to test how much he can endure.',
+  b:'The night becomes a living thing that draws curtains and tests the poet. Comparing it to sea waves captures darkness, vastness and endless repetition in one image. In the next lines he speaks to the night directly: “O long night, will you not clear away?”',
+  p:'Imruʾ al-Qays was a prince of the Kinda tribe, nicknamed “the Wandering King.” After his father, the king, was murdered, he spent the rest of his life seeking revenge and his lost kingdom, and died around 540 CE on his way back from the Byzantine court. He is the most famous poet of the age, said to be the first to stop and weep at the ruins, and his Muʿallaqa is the best known of them all.'}},
+{id:'tarafa',
+ ar:{n:'المسكة الثانية',poet:'طرفة بن العبد',meta:'من معلقته «لخولةَ أطلالٌ» · بحر الطويل',
+  w:[['مَضاضة','ألم وحُرقة'],['الحسام','السيف القاطع'],['المهنّد','المصنوع من حديد الهند، وهو أجود السيوف']],
+  m:'ظلم الأقارب يؤلم الإنسان أكثر من ضربة السيف القاطع، لأنه يأتي ممن يُنتظر منه العون.',
+  b:'قارن بين جرح في القلب وجرح في الجسد، وجعل الأول أشد. قاله طرفة وهو يشكو جفاء ابن عمه وقومه، فخرج البيت من قصته الخاصة إلى حكمة عامة، وصار مثلًا يتردد إلى اليوم.',
+  p:'طرفة بن العبد من بني بكر بن وائل، وديار قومه في شرق الجزيرة العربية ونواحي البحرين. أصغر أصحاب المعلقات سنًّا، وقيل فيه «ابن العشرين». عاش يتيمًا، وتنقّل بين اللهو والخصومة مع أهله، ثم قُتل شابًّا بأمر عمرو بن هند ملك الحيرة بعد أن هجاه، نحو منتصف القرن السادس الميلادي.'},
+ en:{n:'Hold 2',poet:'Ṭarafa ibn al-ʿAbd',meta:'From his Muʿallaqa “Khawla has ruins” · ṭawīl metre',
+  tr:'And the injustice of one’s own kin wounds a man more bitterly than the blow of a sharp Indian sword.',
+  w:[['maḍāḍa','burning pain'],['ḥusām','a cutting sword'],['muhannad','made of Indian steel, the finest blades']],
+  m:'Being wronged by your own family hurts more than a sword wound, because it comes from the people you expect to stand by you.',
+  b:'He weighs a wound of the heart against a wound of the body, and the heart’s wound wins. Written as a complaint about his own cousin and tribe, the line outgrew its story and became a proverb still quoted today.',
+  p:'Ṭarafa belonged to the Bakr ibn Wāʾil tribe of eastern Arabia, around ancient Bahrain. He was the youngest of the Muʿallaqa poets, remembered as “the boy of twenty.” Orphaned young and often at odds with his family, he was put to death by ʿAmr ibn Hind, king of al-Ḥīra, after mocking him in verse, around the mid-6th century.'}},
+{id:'zuhair',
+ ar:{n:'المسكة الثالثة',poet:'زهير بن أبي سلمى',meta:'من معلقته «أمِن أمّ أوفى» · بحر الطويل',
+  w:[['الخليقة','الطبع والخُلق الذي جُبل عليه الإنسان'],['خالها','ظنّها']],
+  m:'أيّ طبع في الإنسان، خيرًا كان أو شرًا، سيظهر للناس في النهاية، حتى لو ظنّ صاحبه أنه أخفاه.',
+  b:'جاء في قسم الحكمة الذي ختم به زهير معلقته. «مهما» تجعل الحكم شاملًا كل طبع، والبيت ينتهي بكلمة «تُعلَمِ» فتقع الحقيقة في آخره حاسمة كالحكم الأخير.',
+  p:'زهير بن أبي سلمى من قبيلة مزينة، ونشأ في ديار غطفان بنجد. شاعر الحكمة والسلام، عُرف بتنقيح شعره حتى سُمّيت بعض قصائده «الحوليات» لأنه يراجع القصيدة حولًا كاملًا. قال معلقته يمدح هرم بن سنان والحارث بن عوف لأنهما تحمّلا ديات القتلى من مالهما فأنهيا حرب داحس والغبراء. توفي قبيل الإسلام، وابنه كعب صاحب قصيدة «بانت سعاد».'},
+ en:{n:'Hold 3',poet:'Zuhayr ibn Abī Sulmā',meta:'From his Muʿallaqa “Is it from Umm Awfā” · ṭawīl metre',
+  tr:'Whatever trait a man may carry, though he imagines it hidden from people, it will come to be known.',
+  w:[['khalīqa','one’s inborn nature'],['khālahā','he supposed it']],
+  m:'Every part of a person’s character, good or bad, shows itself in the end, however sure they are that it is hidden.',
+  b:'It belongs to the section of wisdom sayings that closes the poem. “Whatever” makes the rule cover every trait, and the line ends on “will be known,” so the truth lands at the very end like a final verdict.',
+  p:'Zuhayr came from the Muzayna tribe and grew up among Ghaṭafān in Najd. He is the poet of wisdom and peace, famous for polishing his poems for a whole year. His Muʿallaqa praises two chiefs who paid the blood money from their own wealth to end the long war of Dāḥis and al-Ghabrāʾ. He died shortly before Islam; his son Kaʿb wrote the famous poem “Bānat Suʿād.”'}},
+{id:'antara',
+ ar:{n:'المسكة الرابعة',poet:'عنترة بن شداد',meta:'من معلقته «هل غادرَ الشعراء» · بحر الكامل',
+  w:[['نواهل','شاربة، من النَّهَل وهو أول الشرب'],['بيض الهند','السيوف الهندية اللامعة']],
+  m:'تذكّرتُكِ يا عبلة في أشد لحظات المعركة، والرماح تشرب من دمي والسيوف تقطر منه.',
+  b:'جمع الحب والحرب في لحظة واحدة: حين يكون الموت أقرب ما يكون، يكون الحبيب أول ما يُذكر. ويكمل الصورة بعده: «فوددتُ تقبيلَ السيوفِ لأنها ... لمعتْ كبارقِ ثغرِكِ المتبسّمِ».',
+  p:'عنترة بن شداد العبسي، أبوه من سادة بني عبس وأمه أَمَة حبشية اسمها زبيبة، فوُلد عبدًا. نال حريته بشجاعته، حين أغار قوم على عبس فقال له أبوه: «كُرّ وأنت حر». صار أشهر فرسان العرب، واشتهر بحبه لابنة عمه عبلة، وشهد حرب داحس والغبراء. توفي في أوائل القرن السابع الميلادي، وصارت سيرته من أشهر السِّيَر الشعبية.'},
+ en:{n:'Hold 4',poet:'ʿAntara ibn Shaddād',meta:'From his Muʿallaqa “Have the poets left anything” · kāmil metre',
+  tr:'I remembered you while the spears were drinking from me, and the white blades of India dripped with my blood.',
+  w:[['nawāhil','drinking (their first draught)'],['bīḍ al-hind','gleaming Indian swords']],
+  m:'In the worst moment of battle, with spears and swords drawing his blood, his first thought is of ʿAbla, the woman he loves.',
+  b:'Love and war meet in a single moment: when death is closest, the beloved comes first to mind. The spears are thirsty and drink, so the battle itself comes alive. The next line completes it: he longed to kiss the swords, because they flashed like her smile.',
+  p:'ʿAntara was the son of a noble of the ʿAbs tribe and an enslaved Ethiopian mother, Zabība, so he was born a slave. He won his freedom in battle when his father told him, “Charge, and you are free.” He became the most famous knight of Arabia, remembered for his love of his cousin ʿAbla, and fought in the war of Dāḥis and al-Ghabrāʾ. His life later grew into a much-loved folk epic.'}},
+{id:'labid',
+ ar:{n:'المسكة الخامسة',poet:'لبيد بن ربيعة',meta:'من معلقته «عفتِ الديارُ» · بحر الكامل',
+  w:[['جلا','كشف وأظهر'],['الطلول','ما بقي من آثار الديار'],['زُبُر','كتب، جمع زَبور'],['تُجِدّ متونها','تجدّد سطورها']],
+  m:'غطّى التراب آثار الديار المهجورة، ثم جرفته السيول فظهرت الآثار واضحة، كأنها كتب قديمة بهت خطها فأعادت الأقلام كتابتها.',
+  b:'جعل الطبيعة كاتبًا: الأرض صفحة والسيل قلم والآثار حروف، فالخراب عنده نصّ يُقرأ. وفي البيت مفارقة: المطر الذي يمحو الآثار عادةً هو هنا الذي يُظهرها ويجدّدها.',
+  p:'لبيد بن ربيعة العامري، من بني عامر بن صعصعة، وكان من أشراف قومه وأجوادهم. من المعمَّرين، وأدرك الإسلام فأسلم وصار من الصحابة، وقيل إنه ترك الشعر بعد إسلامه لانشغاله بالقرآن. وهو آخر أصحاب المعلقات موتًا، إذ توفي في الكوفة في خلافة معاوية.'},
+ en:{n:'Hold 5',poet:'Labīd ibn Rabīʿa',meta:'From his Muʿallaqa “The dwellings are effaced” · kāmil metre',
+  tr:'The torrents have laid the ruins bare, as if they were old scriptures whose lines the pens had written anew.',
+  w:[['jalā','uncovered'],['ṭulūl','remains of a camp'],['zubur','books, scriptures'],['tujiddu mutūnahā','renew their lines']],
+  m:'Sand had buried the traces of the abandoned camp; then the floods washed it away and the traces stood out again, like faded books whose writing had been inked over afresh.',
+  b:'Nature becomes a scribe: the land is a page, the flood a pen, the ruins its letters. And there is a twist, since the rain that usually erases is the very thing that restores.',
+  p:'Labīd came from the ʿĀmir ibn Ṣaʿṣaʿa tribe and was known as a noble and generous man. He lived to a great age, embraced Islam and became a Companion of the Prophet; it is said he gave up poetry afterwards, absorbed in the Qur’an. He was the last of the Muʿallaqa poets to die, in Kufa.'}},
+{id:'asha',
+ ar:{n:'المسكة السادسة',poet:'الأعشى',meta:'مطلع معلقته · بحر البسيط',
+  w:[['هريرة','امرأة يتغزّل بها الشاعر'],['الركب','القوم المسافرون على الإبل']],
+  m:'يخاطب الشاعر نفسه: ودّع هريرة، فالقافلة توشك أن ترحل. ثم يتراجع ويسأل: وهل تقدر على الوداع أصلًا؟',
+  b:'يكلّم الشاعر نفسه كأنها رجل آخر، وهو ما يسمّيه البلاغيون «التجريد». صدر البيت أمر حازم وعجزه سؤال منكسر، فيرسم الصراع بين ضرورة الرحيل وعجز القلب عنه.',
+  p:'الأعشى، واسمه ميمون بن قيس، من بني قيس بن ثعلبة، من أهل منفوحة في اليمامة قرب الرياض اليوم. لُقّب بالأعشى لضعف بصره، وبـ«صنّاجة العرب» لموسيقى شعره وكثرة ما غُنّي منه. كان كثير الترحال إلى ملوك العرب والفرس يمدحهم، وأدرك الإسلام ومات قبل أن يُسلم.'},
+ en:{n:'Hold 6',poet:'Al-Aʿshā',meta:'Opening line of his Muʿallaqa · basīṭ metre',
+  tr:'Bid Hurayra farewell, for the caravan is leaving — but can you bear a farewell, O man?',
+  w:[['Hurayra','the woman the poet loves'],['al-rakb','a caravan of riders']],
+  m:'The poet tells himself to say goodbye to Hurayra before the caravan departs, then immediately doubts he can.',
+  b:'He addresses himself as if he were someone else. The first half is a firm command, the second a broken question, so the line holds the whole struggle between having to leave and being unable to let go. Its rhythm makes it one of the most musical openings in Arabic poetry.',
+  p:'Al-Aʿshā, Maymūn ibn Qays, came from Manfūḥa in al-Yamāma, near present-day Riyadh. His name means “the weak-sighted,” and he was called “the cymbal of the Arabs” for the music of his verse, much of which was sung. He travelled widely to the courts of Arab and Persian kings, and lived into the time of Islam but died before embracing it.'}}];
+const VA={imru:['وليلٍ كموجِ البحرِ أرخى سُدولَهُ','عليَّ بأنواعِ الهمومِ ليبتلي'],tarafa:['وظُلمُ ذوي القُربى أشدُّ مَضاضةً','على المرءِ من وقعِ الحُسامِ المُهنَّدِ'],zuhair:['ومهما تكنْ عندَ امرئٍ من خليقةٍ','وإن خالَها تَخفى على الناسِ تُعلَمِ'],antara:['ولقد ذكرتُكِ والرِّماحُ نواهلٌ','منّي وبِيضُ الهندِ تَقطُرُ من دمي'],labid:['وجَلا السُّيولُ عن الطُّلولِ كأنّها','زُبُرٌ تُجِدُّ مُتونَها أقلامُها'],asha:['ودِّعْ هُريرةَ إنَّ الرَّكبَ مُرتحلُ','وهل تُطيقُ وداعًا أيها الرجلُ']};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L='ar';
+try{L=localStorage.getItem('lang')||((navigator.language||'ar').toLowerCase().startsWith('ar')?'ar':'en')}catch(e){}
+function show(){
+  const u=UI[L],root=document.documentElement;
+  root.lang=L;root.dir=L==='ar'?'rtl':'ltr';
+  $('lang').textContent=u.lang;$('home').textContent=u.home;
+  const id=location.hash.slice(1),v=V.find(x=>x.id===id),t=v&&v[L];
+  $('list').innerHTML=V.map(x=>`<a href="#${x.id}"${v&&v.id===x.id?' aria-current="page"':''}><b>${esc(x[L].poet)}</b><span>${esc(L==='ar'?VA[x.id][0]:x.en.n)}</span></a>`).join('');
+  if(!v){
+    $('num').textContent='';$('title').textContent=u.title;$('meta').textContent=u.meta;$('verse').innerHTML='';
+    $('body').innerHTML=u.intro.map(([h,p])=>`<section><h3>${esc(h)}</h3><p>${esc(p)}</p></section>`).join('');
+    $('navh').textContent=u.all;document.title=u.title;return;
+  }
+  $('num').textContent=t.n;$('title').textContent=t.poet;$('meta').textContent=t.meta;
+  const a=VA[v.id];
+  $('verse').innerHTML=`<p>${esc(a[0])}</p><span class="sep">❖</span><p>${esc(a[1])}</p>`+(L==='en'?`<p class="tr">${esc(t.tr)}</p>`:'');
+  $('body').innerHTML=`<section><h3>${u.sec.m}</h3><p>${esc(t.m)}</p></section>
+<section><h3>${u.sec.w}</h3><dl>${t.w.map(([k,d])=>`<dt>${esc(k)}</dt><dd>${esc(d)}</dd>`).join('')}</dl></section>
+<section><h3>${u.sec.b}</h3><p>${esc(t.b)}</p></section>
+<section><h3>${u.sec.p}</h3><p>${esc(t.p)}</p></section>`;
+  $('navh').textContent=u.others;document.title=t.poet;
+}
+$('lang').addEventListener('click',()=>{L=L==='ar'?'en':'ar';try{localStorage.setItem('lang',L)}catch(e){}show()});
+addEventListener('hashchange',()=>{show();window.scrollTo(0,0)});
+show();
+}
+</script>
+</body>
+</html>
